@@ -122,7 +122,6 @@ Enable the "Automatically display at the end of each post" option in settings.
 
 ### Version 1.0.1
 - Changed FR/NL → FR/EN
-- English support instead of Dutch
 
 ### Version 1.0.0
 - Initial release
@@ -132,9 +131,8 @@ Enable the "Automatically display at the end of each post" option in settings.
 
 ## 👨‍💻 Author
 
-**Jimmy - Vygen Solutions**
+**Jimmy**
 - Website: https://vygen.be
-- Blog: https://vygen.be/en/
 
 ## 📄 License
 
@@ -149,7 +147,7 @@ Found a bug or have a feature request? Feel free to:
 
 ## 💡 Related Projects
 
-Check out the [Amazon Affiliates multilingual shortcode](https://vygen.be/en/amazon-partners-wordpress-shortcode/) - similar approach for Amazon affiliate links.
+Check out the [Amazon Affiliates multilingual shortcode](https://vygen.be/en/amazon-wordpress-plugin-safe/) - similar approach for Amazon affiliate links.
 
 ## ⚙️ Technical Requirements
 
@@ -161,7 +159,7 @@ Check out the [Amazon Affiliates multilingual shortcode](https://vygen.be/en/ama
 
 If you find this plugin useful:
 - ⭐ Star it on GitHub
-- ☕ [Buy me a coffee](https://buymeacoffee.com/vygen)
+- ☕ [Buy me a coffee](https://buymeacoffee.com/jimmyvideos)
 - 💬 Share it with other WordPress developers
 
 ---
