@@ -1,0 +1,92 @@
+/* Vygen Buy Me a Coffee - Styles */
+
+.vygen-bmac-container {
+    margin: 30px 0;
+    padding: 25px;
+    background: #f8f9fa;
+    border-radius: 10px;
+    border-left: 4px solid #FFDD00;
+    text-align: center;
+}
+
+.vygen-bmac-content {
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.vygen-bmac-text {
+    font-size: 16px;
+    color: #2c3e50;
+    margin-bottom: 15px;
+    font-weight: 500;
+    line-height: 1.5;
+}
+
+.vygen-bmac-button {
+    display: inline-block;
+    background: #FFDD00;
+    color: #000000;
+    padding: 12px 30px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 16px;
+    transition: all 0.3s ease;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.vygen-bmac-button:hover {
+    background: #ffed4e;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    color: #000000;
+    text-decoration: none;
+}
+
+.vygen-bmac-button:active {
+    transform: translateY(0);
+}
+
+/* Style for sidebar/widget */
+.widget .vygen-bmac-container {
+    padding: 20px;
+    margin: 20px 0;
+}
+
+.widget .vygen-bmac-text {
+    font-size: 14px;
+}
+
+.widget .vygen-bmac-button {
+    font-size: 14px;
+    padding: 10px 20px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .vygen-bmac-container {
+        padding: 20px 15px;
+        margin: 20px 0;
+    }
+    
+    .vygen-bmac-text {
+        font-size: 14px;
+    }
+    
+    .vygen-bmac-button {
+        font-size: 14px;
+        padding: 10px 25px;
+    }
+}
+
+/* Alternative minimalist style (optional) */
+.vygen-bmac-container.minimal {
+    background: transparent;
+    border: none;
+    padding: 15px 0;
+}
+
+.vygen-bmac-container.minimal .vygen-bmac-text {
+    font-size: 14px;
+    color: #666;
+}
